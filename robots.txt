@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://plantmanscapes.github.io/plantman-scapes-site/sitemap.xml

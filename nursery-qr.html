@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en-ZM">
+<head>
+  <meta name="robots" content="noindex, nofollow" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nursery Plant Tag &amp; Care Guide | Plantman Scapes Lusaka</title>
+  <meta name="description" content="Scan a Plantman Scapes nursery label in Lusaka to view watering, sunlight, spacing, and instant WhatsApp ordering." />
+  <link rel="canonical" href="https://plantmanscapes.github.io/plantman-scapes-site/nursery-qr" />
+  <meta name="theme-color" content="#00473c" />
+  <link rel="icon" href="./favicon.ico" sizes="any" />
+  <link rel="icon" href="./icon-192.png" type="image/png" sizes="192x192" />
+  <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+  <link rel="manifest" href="./manifest.json" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://plantmanscapes.github.io/plantman-scapes-site/nursery-qr" />
+  <meta property="og:title" content="Nursery Plant Tag &amp; Care Guide | Plantman Scapes" />
+  <meta property="og:description" content="Scan a Plantman Scapes nursery label in Lusaka to view watering, sunlight, spacing, and WhatsApp ordering." />
+  <meta property="og:image" content="https://plantmanscapes.github.io/plantman-scapes-site/images/hero-garden.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Nursery Plant Tag &amp; Care Guide | Plantman Scapes" />
+  <meta name="twitter:description" content="Scan a Plantman Scapes nursery label in Lusaka to view care notes and order on WhatsApp." />
+  <meta name="twitter:image" content="https://plantmanscapes.github.io/plantman-scapes-site/images/hero-garden.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Montserrat:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-cream: #f4f3e7;
+      --bg-sand: #e8dcc6;
+      --bg-sage: #d8e5d6;
+      --ink: #00473c;
+      --ink-soft: #0b5a4c;
+      --lime: #e6ff55;
+      --white: #fffdf6;
+      --line: rgba(0, 71, 60, 0.16);
+      --font-display: "Syne", "Montserrat", sans-serif;
+      --font-sans: "Montserrat", system-ui, -apple-system, "Segoe UI", sans-serif;
+      --font-mono: "Courier Prime", "Courier New", ui-monospace, monospace;
+      --radius: 20px;
+      --header-h: 92px;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { overflow-x: clip; }
+    body {
+      margin: 0;
+      max-width: 100%;
+      overflow-x: clip;
+      font-family: var(--font-sans);
+      background: var(--bg-cream);
+      color: var(--ink);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    img { max-width: 100%; height: auto; display: block; }
+    a { color: var(--ink); }
+    .container { width: min(1120px, calc(100% - 2rem)); margin: 0 auto; }
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 80;
+      background: var(--bg-cream);
+      border-bottom: 1px solid var(--line);
+    }
+    .header-inner {
+      min-height: var(--header-h);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.65rem;
+      min-width: 0;
+      padding: 0.55rem 0;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
+      text-decoration: none;
+      min-width: 0;
+    }
+    .brand img { width: 52px; height: 62px; object-fit: contain; }
+    .brand-name {
+      font-family: var(--font-display);
+      font-size: clamp(0.78rem, 1.6vw, 0.98rem);
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      white-space: nowrap;
+      font-weight: 700;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      min-width: 44px;
+      padding: 0.65rem 1.15rem;
+      border-radius: 999px;
+      border: 1.5px solid var(--ink);
+      background: transparent;
+      color: var(--ink);
+      font: inherit;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+    }
+    .btn-primary { background: var(--lime); border-color: var(--lime); color: var(--ink); }
+    .btn:focus-visible, a:focus-visible, select:focus-visible {
+      outline: 3px solid var(--ink);
+      outline-offset: 3px;
+    }
+    .wrap {
+      width: min(640px, calc(100% - 2rem));
+      margin: 0 auto;
+      padding: 1.5rem 0 2.5rem;
+    }
+    .card {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+    .plant-photo {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      background: var(--bg-sage);
+    }
+    .card-body { padding: 1.25rem 1.3rem 1.4rem; }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin: 0 0 0.55rem;
+    }
+    h1 {
+      margin: 0 0 0.35rem;
+      font-family: var(--font-display);
+      font-size: clamp(1.45rem, 4vw, 1.9rem);
+      color: var(--ink);
+      line-height: 1.15;
+      font-weight: 700;
+      overflow-wrap: anywhere;
+    }
+    .botanical {
+      font-style: italic;
+      color: var(--ink-soft);
+      margin: 0 0 1rem;
+      font-size: 0.95rem;
+    }
+    .specs {
+      background: var(--bg-sage);
+      border-radius: 16px;
+      padding: 0.9rem 1rem;
+      margin-bottom: 1rem;
+      font-size: 0.95rem;
+    }
+    .spec-row {
+      padding: 0.4rem 0;
+      border-bottom: 1px solid var(--line);
+    }
+    .spec-row:last-child { border-bottom: none; }
+    .spec-row strong { color: var(--ink); }
+    .selector-box { margin-bottom: 1.1rem; }
+    label {
+      display: block;
+      font-size: 0.86rem;
+      font-weight: 700;
+      margin-bottom: 0.4rem;
+      color: var(--ink);
+    }
+    select {
+      width: 100%;
+      max-width: 100%;
+      min-height: 44px;
+      padding: 0.65rem 1rem;
+      border-radius: 999px;
+      border: 1.5px solid var(--ink);
+      font-size: 0.95rem;
+      font-family: var(--font-sans);
+      background: var(--white);
+      color: var(--ink);
+    }
+    .community-note {
+      margin: 0 0 0.85rem;
+      font-size: 0.92rem;
+    }
+    .enquiry-note {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 0.9rem 1rem;
+      margin: 0 0 0.85rem;
+      white-space: pre-wrap;
+      font-size: 0.92rem;
+    }
+    .order-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+    }
+    .order-btn, .copy-btn {
+      display: flex;
+      width: 100%;
+    }
+    .copy-status {
+      min-height: 1.2em;
+      margin: 0.45rem 0 0;
+      font-size: 0.86rem;
+      font-weight: 700;
+    }
+    @media (max-width: 767px) {
+      :root { --header-h: 76px; }
+      .brand img { width: 44px; height: 52px; }
+      .brand-name { font-size: 0.7rem; letter-spacing: 0.03em; }
+    }
+    @media (max-width: 420px) {
+      .brand-name { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./" aria-label="Plantman Scapes home">
+        <img src="./images/plantman-logo-transparent.png" alt="Plantman Scapes official logo" width="329" height="394" />
+        <span class="brand-name">Plantman Scapes</span>
+      </a>
+      <a class="btn" href="./">Home</a>
+    </div>
+  </header>
+
+  <div class="wrap">
+    <div class="card">
+      <img class="plant-photo" id="pPhoto" src="./images/plant-king-palm.jpg" alt="King Alexander palm with a ringed trunk in a planted Lusaka garden" width="800" height="600" />
+      <div class="card-body">
+        <div class="selector-box">
+          <label for="plantPicker">Choose a plant</label>
+          <select id="plantPicker">
+            <option value="king-palm">King Alexander Palm (Archontophoenix alexandrae)</option>
+            <option value="duranta-gold">Duranta 'Sheena's Gold' Hedge (Duranta erecta)</option>
+            <option value="bougainvillea">Bougainvillea Climber (Bougainvillea spectabilis)</option>
+            <option value="ornamental-sedge">Ornamental Sedge Ground Cover (Carex spp.)</option>
+            <option value="garden-croton">Garden Croton (Codiaeum variegatum)</option>
+            <option value="snake-plant">Snake Plant Indoor Set (Dracaena trifasciata)</option>
+          </select>
+        </div>
+
+        <span class="eyebrow" id="pCat">Palm Trees</span>
+        <h1 id="pName">King Alexander Palm</h1>
+        <div class="botanical" id="pBotanical">Archontophoenix alexandrae</div>
+
+        <div class="specs">
+          <div class="spec-row"><strong>Sunlight:</strong> <span id="pLight">Full Sun to Semi-Shade</span></div>
+          <div class="spec-row"><strong>Watering:</strong> <span id="pWater">Moderate; keep moist during establishment</span></div>
+          <div class="spec-row"><strong>Mature Size:</strong> <span id="pSize">6m &ndash; 12m height</span></div>
+          <div class="spec-row"><strong>Planting Spacing:</strong> <span id="pSpacing">2.5m &ndash; 3.5m specimen spacing</span></div>
+          <div class="spec-row"><strong>Lusaka Climate Tip:</strong> <span id="pLusaka">Thrives in warm Lusaka summers; protect young seedlings in peak dry spells.</span></div>
+        </div>
+
+        <p class="community-note">Clicking opens the Plantman WhatsApp Community. Join the <strong>General</strong> group to make your enquiry. Visitors cannot join other groups directly. Once there is business to discuss, the team either moves to a private chat or approves and adds you to the relevant topic group.</p>
+        <div class="enquiry-note" id="enquiryNote">Hello Plantman Scapes, I scanned the nursery QR tag for King Alexander Palm (Archontophoenix alexandrae) and would like to check stock and Lusaka delivery.</div>
+        <div class="order-actions">
+          <button type="button" class="btn copy-btn" id="copyNoteBtn" data-copy-label="Copy enquiry note">Copy enquiry note</button>
+          <a id="waOrderBtn" class="btn btn-primary order-btn" href="https://chat.whatsapp.com/KlzG7qubkBb25fTcP6VQLL" target="_blank" rel="noopener noreferrer">
+            Order or Reserve This Plant on WhatsApp
+          </a>
+        </div>
+        <p class="copy-status" id="copyStatus" aria-live="polite"></p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const COMMUNITY_URL = "https://chat.whatsapp.com/KlzG7qubkBb25fTcP6VQLL";
+      let currentNote = "";
+      const plants = {
+        "king-palm": {
+          cat: "Palm Trees",
+          name: "King Alexander Palm",
+          botanical: "Archontophoenix alexandrae",
+          image: "./images/plant-king-palm.jpg",
+          imageAlt: "King Alexander palm with a ringed trunk in a planted Lusaka garden",
+          light: "Full Sun to Semi-Shade",
+          water: "Moderate; keep moist during establishment",
+          size: "6m – 12m height",
+          spacing: "2.5m – 3.5m specimen spacing",
+          lusaka: "Thrives in warm Lusaka summers; protect young seedlings in peak dry spells."
+        },
+        "duranta-gold": {
+          cat: "Hedges & Screening",
+          name: "Duranta 'Sheena's Gold' Hedge",
+          botanical: "Duranta erecta 'Sheena's Gold'",
+          image: "./images/plant-duranta-gold.jpg",
+          imageAlt: "Golden Duranta hedge lining a stone garden path",
+          light: "Full Sun",
+          water: "Moderate during establishment; resilient thereafter",
+          size: "1.5m – 2.5m trimmed hedge",
+          spacing: "60 cm recommended hedge spacing",
+          lusaka: "Bright golden-lime foliage that handles Lusaka heat and regular hedge trimming."
+        },
+        "bougainvillea": {
+          cat: "Creepers & Climbers",
+          name: "Bougainvillea Climber",
+          botanical: "Bougainvillea spectabilis",
+          image: "./images/plant-bougainvillea.jpg",
+          imageAlt: "Magenta bougainvillea climbing a sunlit garden wall",
+          light: "Full Sun",
+          water: "Low once established; drought tolerant",
+          size: "3m – 6m spread on trellis/wall",
+          spacing: "1.5m – 2.0m along walls/fences",
+          lusaka: "Well suited to sunny Lusaka walls and bright dry-season color."
+        },
+        "ornamental-sedge": {
+          cat: "Ground Cover",
+          name: "Ornamental Sedge Ground Cover",
+          botanical: "Carex spp.",
+          image: "./images/plant-ornamental-sedge.jpg",
+          imageAlt: "Ornamental sedge ground cover edging a stone garden path",
+          light: "Full Sun to Semi-Shade",
+          water: "Low to moderate; steady moisture early on",
+          size: "0.3m – 0.5m height",
+          spacing: "0.35m – 0.45m staggered grid",
+          lusaka: "Useful for softening borders and stabilizing gentle slopes."
+        },
+        "garden-croton": {
+          cat: "Shrubs",
+          name: "Garden Croton",
+          botanical: "Codiaeum variegatum",
+          image: "./images/plant-garden-croton.jpg",
+          imageAlt: "Garden croton with red, orange, and yellow variegated leaves",
+          light: "Full Sun to Semi-Shade",
+          water: "Moderate; consistent moisture without soggy soil",
+          size: "1.2m – 2.4m shrub",
+          spacing: "0.8m – 1.2m border spacing",
+          lusaka: "Leaf tones deepen with bright light; shelter exposed foliage during cold winter nights."
+        },
+        "snake-plant": {
+          cat: "Indoor, Fruit & Indigenous",
+          name: "Snake Plant & Air-Purifying Indoor Set",
+          botanical: "Dracaena trifasciata",
+          image: "./images/plant-snake-plant.jpg",
+          imageAlt: "Snake plant and leafy indoor plant in ceramic pots by a window",
+          light: "Bright Indirect / Low Light",
+          water: "Low; allow soil to dry between waterings",
+          size: "0.5m – 0.9m upright leaves",
+          spacing: "0.4m – 0.6m planter grouping",
+          lusaka: "Hardy indoor choice for offices, bedrooms, and low-light interiors."
+        }
+      };
+
+      const picker = document.getElementById("plantPicker");
+      const photo = document.getElementById("pPhoto");
+      function render(slug) {
+        const key = slug in plants ? slug : "king-palm";
+        const p = plants[key];
+        picker.value = key;
+        photo.src = p.image;
+        photo.alt = p.imageAlt;
+        document.getElementById("pCat").textContent = p.cat;
+        document.getElementById("pName").textContent = p.name;
+        document.getElementById("pBotanical").textContent = p.botanical;
+        document.getElementById("pLight").textContent = p.light;
+        document.getElementById("pWater").textContent = p.water;
+        document.getElementById("pSize").textContent = p.size;
+        document.getElementById("pSpacing").textContent = p.spacing;
+        document.getElementById("pLusaka").textContent = p.lusaka;
+        currentNote = `Hello Plantman Scapes, I scanned the nursery QR tag for ${p.name} (${p.botanical}) and would like to check stock and Lusaka delivery.`;
+        document.getElementById("enquiryNote").textContent = currentNote;
+        document.getElementById("waOrderBtn").href = COMMUNITY_URL;
+      }
+
+      function copyText(value) {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          return navigator.clipboard.writeText(value).then(() => true).catch(() => fallbackCopy(value));
+        }
+        return Promise.resolve(fallbackCopy(value));
+      }
+
+      function fallbackCopy(value) {
+        const area = document.createElement("textarea");
+        area.value = value;
+        area.setAttribute("readonly", "");
+        area.style.position = "fixed";
+        area.style.left = "-9999px";
+        document.body.appendChild(area);
+        area.select();
+        let ok = false;
+        try { ok = document.execCommand("copy"); } catch (err) { ok = false; }
+        document.body.removeChild(area);
+        return ok;
+      }
+
+      const copyBtn = document.getElementById("copyNoteBtn");
+      const copyStatus = document.getElementById("copyStatus");
+      copyBtn.addEventListener("click", () => {
+        copyText(currentNote).then((ok) => {
+          if (!ok) return;
+          copyBtn.textContent = "Copied";
+          copyStatus.textContent = "Copied";
+          window.setTimeout(() => {
+            copyBtn.textContent = copyBtn.getAttribute("data-copy-label") || "Copy enquiry note";
+            copyStatus.textContent = "";
+          }, 1600);
+        });
+      });
+
+      const params = new URLSearchParams(window.location.search);
+      render(params.get("plant") || "king-palm");
+      picker.addEventListener("change", () => render(picker.value));
+    })();
+  </script>
+</body>
+</html>

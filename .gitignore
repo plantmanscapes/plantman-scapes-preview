@@ -1,0 +1,8 @@
+# Local and system files
+.DS_Store
+*.pem
+.env*.local
+/node_modules/
+
+# Local Vercel configuration
+.vercel
