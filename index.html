@@ -3018,6 +3018,14 @@
     })();
   </script>
   <script>
+    // Preview-only. Re-apply this block after each re-sync from plantman-scapes-site main.
+    // The AI flag stays off unless the URL contains ?ai_preview=1.
+    window.PLANTMAN_AI_CONFIG = Object.assign({}, window.PLANTMAN_AI_CONFIG, {
+      apiBase: "https://plantman-scapes-api.vercel.app",
+      turnstileSiteKey: "0x4AAAAAAHNDqLkrdsRT4vgw"
+    });
+  </script>
+  <script>
     (function () {
       const COMMUNITY_URL = "https://chat.whatsapp.com/KlzG7qubkBb25fTcP6VQLL";
       const MAX_DIMENSION = 1280;
